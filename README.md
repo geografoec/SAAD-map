@@ -4,7 +4,7 @@ Reproducible R workflow and geospatial products for the climate-based operationa
 
 This repository contains the processing workflow, spatial outputs, and figure-generation scripts associated with the manuscript:
 
-**Hurtado-Pidal, J., Julio, N., Gayo, E. M., Rozas-Dávila, A., Conicelli, B., & Valencia, B. G. (in preparation).**  
+**Hurtado-Pidal, J., Julio, N., Gayo, E. M., Rozas-Dávila, A., Conicelli, B., & Valencia, B. G. (under review).**  
 *Bridging the gap: From a conceptual region to an operational and reproducible delineation of the South American Arid Diagonal.*
 
 ## Main output
