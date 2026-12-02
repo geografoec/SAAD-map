@@ -1,6 +1,8 @@
 # Large WorldClim rasters cropped to South America
-inputs/WorldClim2.1_SouthAmerica/*
-!inputs/WorldClim2.1_SouthAmerica/README.md
+inputs/WorldClim2.1_SouthAmerica/
+
+# Large RESOLVE Ecoregions 2017 dataset
+inputs/Ecoregions2017/
 
 # R / RStudio temporary files
 .Rhistory
